@@ -6,12 +6,12 @@ namespace hello
     {
         static void Main(string[] args)
         {
-            SayHello();
+
         }
         
-        static void SayHello()
+        static void greetWhite()
         {
-            Console.WriteLine("hello");
+            Console.WriteLine("hello white");
         }
     }
 }
