@@ -6,9 +6,15 @@ namespace hello
     {
         static void Main(string[] args)
         {
-
+            helloEveryone();
+            greetWhite();
         }
-        
+
+        static void helloEveryone()
+        {
+            Console.WriteLine("hello everyone");
+        }
+
         static void greetWhite()
         {
             Console.WriteLine("hello white");
